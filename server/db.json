@@ -1,0 +1,72 @@
+{
+  "categories": [
+    {
+      "id": "682aec93-8171-4ae9-ba48-dc7c52ee9019",
+      "name": "Máy Tính",
+      "description": "hàng xịn",
+      "status": "active"
+    },
+    {
+      "id": "b11cd939-29d0-461d-a0e6-389f8568838c",
+      "name": "Thời trang",
+      "description": "hàng Quảng Châu",
+      "status": "inactive"
+    }
+  ],
+  "products": [
+    {
+      "id": "46a5bf1a-fe57-4e8c-a314-7b5f4eb31cbe",
+      "code": "123456789",
+      "name": "Laptop dell 357",
+      "category": "Máy Tính",
+      "price": 15000,
+      "image": "https://res.cloudinary.com/dg10ca49n/image/upload/v1759221960/mzdelx06uawlsf3on8tr.jpg",
+      "status": "active"
+    },
+    {
+      "id": "f4e45bab-a6ee-42f2-b410-225cbd1bf46b",
+      "code": "123456789",
+      "name": "Laptop dell 357456",
+      "category": "Máy Tính",
+      "price": 15000,
+      "image": "https://res.cloudinary.com/dg10ca49n/image/upload/v1759201548/ublkonj6ebppssg5mlj7.jpg",
+      "status": "active"
+    },
+    {
+      "id": "182360e0-f137-4f5f-84fa-44f8f6412fbb",
+      "code": "321654987",
+      "name": "Laptop dell 789",
+      "category": "Máy Tính",
+      "price": 15800,
+      "image": "https://res.cloudinary.com/dg10ca49n/image/upload/v1759201820/vb68nl6sij85dywql0f9.jpg",
+      "status": "active"
+    },
+    {
+      "id": "73beaa8a-b959-4539-9272-95ae4c8a9e51",
+      "code": "88888888",
+      "name": "Macbook 5 Pro",
+      "category": "Máy Tính",
+      "price": 23500,
+      "image": "https://res.cloudinary.com/dg10ca49n/image/upload/v1759202695/pvdxoqyuuf7th0rsejja.jpg",
+      "status": "active"
+    },
+    {
+      "id": "ce9486a0-2129-4246-8679-f04573eb8e09",
+      "code": "99999999",
+      "name": "Macbook 6 Promax",
+      "category": "Máy Tính",
+      "price": 450000,
+      "image": "https://res.cloudinary.com/dg10ca49n/image/upload/v1759202799/iph4xqeynq90udix3xfz.jpg",
+      "status": "active"
+    },
+    {
+      "id": "2e26a86c-1ebb-4b0a-9cde-468a1863b5c4",
+      "code": "666666666",
+      "name": "ThinkPad Vip Pro",
+      "category": "Máy Tính",
+      "price": 25000,
+      "image": "https://res.cloudinary.com/dg10ca49n/image/upload/v1759202847/q2s3ali1prvdbpjuinio.jpg",
+      "status": "active"
+    }
+  ]
+}
